@@ -1,0 +1,28 @@
+# Vivado
+.Xil/
+*.jou
+*.log
+*.str
+*.vcd
+*.wdb
+*_webtalk.tcl
+*_webtalk.html
+webtalk*.html
+webtalk*.xml
+vivado*.log
+vivado*.jou
+vivado_pid*.zip
+vivado_pid*.str
+project_*/project_*.cache
+project_*/project_*.gen
+project_*/project_*.runs
+project_*/project_*.srcs
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+*.bak
+c5_pin_model_dump.txt
+*.qarlog
